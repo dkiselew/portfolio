@@ -507,51 +507,72 @@
       </div>
     </section>
 
-    <section id="work" class="scroll-mt-8">
-      <div class="grid md:grid-cols-2">
-        <h2 class="flex items-start min-h-[40vh] md:min-h-[70vh] px-6 sm:px-10 lg:px-16 pt-8 sm:pt-10 text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-[1.05] md:order-1">
-          <span>
-            <span class="text-neutral-300">Other</span><br />
-            Projects
-          </span>
-        </h2>
-
-        <a href="./wineradar.html" class="group relative block min-h-[70vh] overflow-hidden bg-neutral-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-white md:order-4">
-          <img
-            src="./works/wineradar/ui-camera-wineradar.png"
-            alt="Wineradar web catalog: shop chips, filters, and wine cards with prices"
-            class="absolute inset-0 w-full h-full object-cover object-left-top transition-transform duration-700 ease-out group-hover:scale-[1.04] motion-reduce:transition-none motion-reduce:group-hover:scale-100"
-          />
-          <div class="absolute inset-x-0 bottom-0 pt-28 px-6 sm:px-10 pb-8 sm:pb-10 bg-gradient-to-t from-black/80 via-black/35 to-transparent">
-            <h3 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-white">Wineradar</h3>
-            <p class="mt-1.5 text-sm sm:text-base text-white/80">Mobile catalog, scan, and price tracking</p>
-          </div>
-        </a>
-
-        <a href="./neuromm.html" class="group relative block min-h-[70vh] overflow-hidden bg-neutral-950 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-white md:order-2">
-          <img
-            src="./works/neuromm/ui-camera-shot.png"
-            alt="Neuromm dark inbox with an AI agent drafting a reply beside the conversation"
-            class="absolute inset-0 w-full h-full object-cover object-top transition-transform duration-700 ease-out group-hover:scale-[1.04] motion-reduce:transition-none motion-reduce:group-hover:scale-100"
-          />
-          <div class="absolute inset-x-0 bottom-0 pt-28 px-6 sm:px-10 pb-8 sm:pb-10 bg-gradient-to-t from-black/80 via-black/35 to-transparent">
-            <h3 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-white">Neuromm</h3>
-            <p class="mt-1.5 text-sm sm:text-base text-white/80">AI CRM — agent inside the working UI</p>
-          </div>
-        </a>
-
-        <a href="./onelineplayer.html" class="group relative block min-h-[70vh] overflow-hidden bg-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-ink md:order-3">
-          <img
-            src="./works/onelineplayer/onelineplayer-original.png"
-            alt="OneLinePlayer embed configurator with preview, loop toggle, and control checkboxes"
-            class="absolute inset-0 w-full h-full object-cover object-top transition-transform duration-700 ease-out group-hover:scale-[1.04] motion-reduce:transition-none motion-reduce:group-hover:scale-100"
-          />
-          <div class="absolute inset-x-0 bottom-0 pt-28 px-6 sm:px-10 pb-8 sm:pb-10 bg-gradient-to-t from-black/80 via-black/35 to-transparent">
-            <h3 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-white">OneLinePlayer</h3>
-            <p class="mt-1.5 text-sm sm:text-base text-white/80">Embeddable player — no install</p>
-          </div>
-        </a>
+    <section id="work" class="work-fan scroll-mt-8" aria-labelledby="work-title">
+      <div class="work-fan-copy">
+        <p class="work-fan-kicker">and more</p>
+        <h2 id="work-title" class="work-fan-title">Projects</h2>
       </div>
+
+      <ul class="work-fan-stage">
+        <li class="work-device work-device-left">
+          <a href="./onelineplayer.html">
+            <span class="work-device-lift">
+              <span class="work-device-shell">
+                <span class="work-device-screen">
+                  <img
+                    src="./works/onelineplayer/onelineplayer-screen.png"
+                    alt=""
+                    width="2672"
+                    height="1412"
+                    decoding="async"
+                  />
+                </span>
+              </span>
+              <span class="work-device-name">OneLinePlayer</span>
+            </span>
+            <span class="sr-only">Embeddable player, no install</span>
+          </a>
+        </li>
+
+        <li class="work-device work-device-center">
+          <a href="./neuromm.html">
+            <span class="work-device-lift">
+              <span class="work-device-shell">
+                <span class="work-device-screen">
+                  <img
+                    src="./works/neuromm/board.png"
+                    alt=""
+                    width="1600"
+                    decoding="async"
+                  />
+                </span>
+              </span>
+              <span class="work-device-name">Neuromm</span>
+            </span>
+            <span class="sr-only">AI CRM, agent inside the working UI</span>
+          </a>
+        </li>
+
+        <li class="work-device work-device-right">
+          <a href="./wineradar.html">
+            <span class="work-device-lift">
+              <span class="work-device-shell">
+                <span class="work-device-screen">
+                  <img
+                    src="./works/wineradar/wineradar-web-screenshot.png"
+                    alt=""
+                    width="2432"
+                    height="1498"
+                    decoding="async"
+                  />
+                </span>
+              </span>
+              <span class="work-device-name">Wineradar</span>
+            </span>
+            <span class="sr-only">Mobile catalog, scan, and price tracking</span>
+          </a>
+        </li>
+      </ul>
     </section>
 
   </main>
